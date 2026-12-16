@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Sunil Barewar
 
 🚀 Full Stack Engineer | AI Engineer |  
-📍 Maharashtra, India  
+📍 Remote, India  
 📫 [dev.sunilbarewar@gmail.com](mailto:dev.sunilbarewar@gmail.com)
 🔗 [LinkedIn](https://linkedin.com/in/sunil-barewar) 
 
